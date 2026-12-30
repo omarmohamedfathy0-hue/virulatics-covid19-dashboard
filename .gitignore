@@ -1,0 +1,14 @@
+*.xlsx
+*.xls
+*.csv
+*.pbix
+*.pbit
+*.zip
+*.parquet
+*.db
+*.env
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
